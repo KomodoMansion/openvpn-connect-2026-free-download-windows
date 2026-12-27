@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="OpenVPN Connect 2026 logo" width="96"></p>
 <h1 align="center">OpenVPN Connect 2026</h1>
 <p align="center">Official OpenVPN client for Windows with .ovpn profile import, the DCO kernel driver and sign-in screen connections</p>
+<p align="center"><b>OpenVPN Connect 2026 3.9.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -101,6 +102,14 @@ A 3.9.0 feature that puts administrator-supplied profiles on the Windows sign-in
 Yes. Any server that speaks the OpenVPN protocol works, including the community edition. Drop the .ovpn file into the import screen or point the client at the server address; certificates and keys inside the file are used as provided.
 
 </details>
+
+<details>
+<summary>Where can I download OpenVPN Connect 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the OpenVPN Connect 2026 3.9.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: openvpn connect 2026 free download, openvpn connect 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
