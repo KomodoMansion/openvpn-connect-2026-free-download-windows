@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="OpenVPN Connect 2026 logo" width="96"></p>
 <h1 align="center">OpenVPN Connect 2026</h1>
 <p align="center">Official OpenVPN client for Windows with .ovpn profile import, the DCO kernel driver and sign-in screen connections</p>
-<p align="center"><b>OpenVPN Connect 2026 3.9.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>OpenVPN Connect 2026 3.9.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-3.9.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,15 +20,16 @@ The line picked up two features worth naming. Version 3.9.0 from 8 June 2026 add
 
 ## Screenshots
 
-![OpenVPN Connect window with a connected profile, showing the session timer, traffic counters and the Disconnect switch](screenshots/openvpn_connect_connected.png)
+![OpenVPN Connect window with a connected profile, showing the session timer, traffic counters and the Disconnect switch](screenshots/openvpn-connect-2026-1.png)
 
-![OpenVPN Connect import screen with a profile file dropped into the window and the Browse option below it](screenshots/openvpn_connect_import_profile.png)
+![OpenVPN Connect import screen with a profile file dropped into the window and the Browse option below it](screenshots/openvpn-connect-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Profile import:** Import a .ovpn file from disk or drag it onto the window, or paste a server URL or Cloud ID. Once a profile works, 3.8 and later let the server address be pre-seeded through a global configuration file.
 - **DCO driver:** The Data Channel Offload driver handles encryption and decryption in the kernel, which cuts per-packet overhead and CPU use on busy links. The installer ships and updates the driver with the client.
@@ -38,7 +41,14 @@ The line picked up two features worth naming. Version 3.9.0 from 8 June 2026 add
 - **Connection statistics:** The status view shows the session timer, bytes sent and received, and current transfer rate, with the assigned address and push options behind the details panel.
 - **Crypto and certificate updates:** 3.9.1 moves to OpenVPN Core 3.11.8 and OpenSSL 3.5.9, drops the compromised eMudhra emSign ECC Root CA G3 trust anchor, and signs installers with a renewed code-signing certificate, so SmartScreen may ask once on first download.
 
-## How it works
+## What's new in 3.9.1
+
+- **Profile import**
+- **DCO driver**
+- **Pre-Login Connect**
+- **Access Server and CloudConnexa**
+
+## How to install
 
 1. Press the download button on this page and save the Windows installer from the landing page. An installer stub picks the right package for the machine, and standalone MSIs are published for administrators who deploy by policy.
 2. Run the installer and accept the prompts. It installs the client and the DCO driver, then adds OpenVPN Connect to the Start menu; a reboot is only needed if the driver was not present before.
@@ -118,6 +128,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: openvpn connect 2026 · openvpn connect 2026 free download · openvpn connect 2026 full version · openvpn connect 2026 offline installer · openvpn connect 2026 windows 11 · openvpn connect 2026 windows 10 · openvpn connect 2026 setup · openvpn connect 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
