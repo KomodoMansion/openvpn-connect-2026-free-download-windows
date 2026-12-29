@@ -30,7 +30,6 @@ The line picked up two features worth naming. Version 3.9.0 from 8 June 2026 add
 
 ## Features
 
-
 - **Profile import:** Import a .ovpn file from disk or drag it onto the window, or paste a server URL or Cloud ID. Once a profile works, 3.8 and later let the server address be pre-seeded through a global configuration file.
 - **DCO driver:** The Data Channel Offload driver handles encryption and decryption in the kernel, which cuts per-packet overhead and CPU use on busy links. The installer ships and updates the driver with the client.
 - **Pre-Login Connect:** Profiles pushed by an administrator show up on the Windows sign-in screen, so the tunnel is up before the desktop loads. Username and password, OTP MFA and SAML via QR code are supported; the session continues in the app after sign-in.
@@ -120,7 +119,6 @@ Use the download button on this page — it opens the OpenVPN Connect 2026 3.9.1
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -128,9 +126,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_openvpn-connect-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: openvpn connect 2026 · openvpn connect 2026 free download · openvpn connect 2026 full version · openvpn connect 2026 offline installer · openvpn connect 2026 windows 11 · openvpn connect 2026 windows 10 · openvpn connect 2026 setup · openvpn connect 2026 x64*
 
 ## Credits
 
