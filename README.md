@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_openvpn-connect-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_openvpn-connect-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 OpenVPN Connect 2026 is the 3.9.1 (5153) build of OpenVPN Inc.'s official Windows client, released on 17 December 2026. The client takes a connection profile from an Access Server, a CloudConnexa tenant or a plain .ovpn file, then brings the tunnel up from a single switch in the window or from the tray. Traffic is handled by OpenVPN Core 3.11.8 with OpenSSL 3.5.9, and on supported hardware the Data Channel Offload driver moves packet encryption into the kernel instead of the service process.
@@ -25,7 +25,7 @@ The line picked up two features worth naming. Version 3.9.0 from 8 June 2026 add
 ![OpenVPN Connect import screen with a profile file dropped into the window and the Browse option below it](screenshots/openvpn-connect-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_openvpn-connect-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_openvpn-connect-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -124,7 +124,7 @@ Use the download button on this page — it opens the OpenVPN Connect 2026 3.9.1
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_openvpn-connect-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_openvpn-connect-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
